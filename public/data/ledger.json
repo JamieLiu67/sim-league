@@ -1,0 +1,2856 @@
+{
+  "started": "2026-11-06",
+  "timezone": "Asia/Shanghai",
+  "start_cash": 15000,
+  "target_annual_return": 0.1,
+  "allowed": [
+    "支付宝可买场外基金（含债基/QDII/黄金积存/主题行业基金等，贴近主办人组合思路）",
+    "定投小额分期买入（与真实支付宝场外一致，可¥10/¥20起）"
+  ],
+  "forbidden": [
+    "A股/港股/美股个股",
+    "场内ETF",
+    "杠杆/融资融券/期货期权等衍生品",
+    "真实下单"
+  ],
+  "cash_yield": 0,
+  "players": {
+    "李大霄": {
+      "cash": 4500,
+      "holdings": [
+        {
+          "code": "007466",
+          "name": "华泰柏瑞中证红利低波ETF联接A",
+          "theme": "红利低波",
+          "shares": 2703.3522,
+          "cost": 4500,
+          "nav": 1.6909,
+          "value": 4571.1,
+          "return_pct": 0.0158,
+          "as_of": "2026-11-30"
+        },
+        {
+          "code": "001594",
+          "name": "天弘中证银行ETF联接A",
+          "theme": "银行",
+          "shares": 1578.532,
+          "cost": 3000,
+          "nav": 1.9663,
+          "value": 3103.87,
+          "return_pct": 0.03462333,
+          "as_of": "2026-11-30"
+        },
+        {
+          "code": "110020",
+          "name": "易方达沪深300ETF联接A",
+          "theme": "A股宽基",
+          "shares": 880.7986,
+          "cost": 1500,
+          "nav": 1.6953,
+          "value": 1493.22,
+          "return_pct": -0.00452,
+          "as_of": "2026-11-30"
+        },
+        {
+          "code": "110031",
+          "name": "易方达恒生国企ETF联接A",
+          "theme": "港股H",
+          "shares": 1466.8492,
+          "cost": 1500,
+          "nav": 0.9476,
+          "value": 1389.99,
+          "return_pct": -0.07334,
+          "as_of": "2026-11-30"
+        }
+      ],
+      "nav": 15058.18,
+      "return_pct": 0.00387867,
+      "pending_buys": [],
+      "note": "现金30%+红利30%+银行20%+沪深300 10%+恒生国企10%",
+      "invested_pending": 0,
+      "awaiting_remap": null
+    },
+    "Serenity": {
+      "cash": 5500,
+      "holdings": [
+        {
+          "code": "008887",
+          "name": "华夏国证半导体芯片ETF联接A",
+          "theme": "半导体",
+          "shares": 3697.4978,
+          "cost": 5500,
+          "nav": 1.7058,
+          "value": 6307.19,
+          "return_pct": 0.14676182,
+          "as_of": "2026-11-30"
+        },
+        {
+          "code": "007817",
+          "name": "国泰中证全指通信设备ETF联接A",
+          "theme": "通信设备",
+          "shares": 1638.7274,
+          "cost": 4000,
+          "nav": 2.7352,
+          "value": 4482.25,
+          "return_pct": 0.1205625,
+          "as_of": "2026-11-30"
+        }
+      ],
+      "nav": 16289.44,
+      "return_pct": 0.08596267,
+      "pending_buys": [],
+      "note": "半导体+通信+现金；008887加仓¥1000已按2026-11-26官方单位净值1.3544于11-27下午日结确认738.3343份；007817此前已按−10%档加过",
+      "invested_pending": 0,
+      "awaiting_remap": null
+    },
+    "巴菲特": {
+      "cash": 6000,
+      "holdings": [
+        {
+          "code": "110020",
+          "name": "易方达沪深300ETF联接A",
+          "theme": "A股宽基",
+          "shares": 2642.3958,
+          "cost": 4500,
+          "nav": 1.6953,
+          "value": 4479.65,
+          "return_pct": -0.00452222,
+          "as_of": "2026-11-30"
+        },
+        {
+          "code": "000248",
+          "name": "汇添富中证主要消费ETF联接A",
+          "theme": "主要消费",
+          "shares": 1549.7469,
+          "cost": 3000,
+          "nav": 1.9092,
+          "value": 2958.78,
+          "return_pct": -0.01374,
+          "as_of": "2026-11-30"
+        },
+        {
+          "code": "110051",
+          "name": "易方达安和中短债债券A",
+          "theme": "中短债",
+          "shares": 1422.7449,
+          "cost": 1500,
+          "nav": 1.0529,
+          "value": 1498.01,
+          "return_pct": -0.00132667,
+          "as_of": "2026-11-30"
+        }
+      ],
+      "nav": 14936.44,
+      "return_pct": -0.00423733,
+      "pending_buys": [],
+      "invested_pending": 0,
+      "awaiting_remap": null,
+      "note": "调研重置：现金40%+沪深300 30%+消费20%+中短债10%；无红利主仓无黄金"
+    },
+    "徐冲浪": {
+      "cash": 15000,
+      "holdings": [],
+      "nav": 15000,
+      "return_pct": 0,
+      "pending_buys": [],
+      "note": "调研重置全现金；等回撤档",
+      "invested_pending": 0,
+      "awaiting_remap": null
+    },
+    "桥水全天候": {
+      "cash": 2250,
+      "holdings": [
+        {
+          "code": "110020",
+          "name": "易方达沪深300ETF联接A",
+          "theme": "A股宽基",
+          "shares": 1761.5972,
+          "cost": 3000,
+          "nav": 1.6953,
+          "value": 2986.44,
+          "return_pct": -0.00452,
+          "as_of": "2026-11-30"
+        },
+        {
+          "code": "040040",
+          "name": "华安纯债债券A",
+          "theme": "纯债",
+          "shares": 6927.7665,
+          "cost": 7500,
+          "nav": 1.0797,
+          "value": 7479.91,
+          "return_pct": -0.00267867,
+          "as_of": "2026-11-30"
+        },
+        {
+          "code": "000216",
+          "name": "华安黄金易ETF联接A",
+          "theme": "黄金",
+          "shares": 736.6181,
+          "cost": 2250,
+          "nav": 2.7066,
+          "value": 1993.73,
+          "return_pct": -0.11389778,
+          "as_of": "2026-11-30"
+        }
+      ],
+      "nav": 14710.08,
+      "return_pct": -0.019328,
+      "pending_buys": [],
+      "awaiting_remap": null,
+      "note": "调研重置：股20%+债50%+金15%+现金15%（海外占位）",
+      "invested_pending": 0
+    }
+  },
+  "price_marks": [
+    {
+      "code": "007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "date": "2026-11-13",
+      "nav": 1.6917,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 1.6917（+1.22%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "001594",
+      "name": "天弘中证银行ETF联接A",
+      "date": "2026-11-13",
+      "nav": 1.9581,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 1.9581（+1.39%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "date": "2026-11-13",
+      "nav": 1.6653,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 1.6653（-0.66%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110031",
+      "name": "易方达恒生国企ETF联接A",
+      "date": "2026-11-13",
+      "nav": 0.9721,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 0.9721（-1.44%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "date": "2026-11-13",
+      "nav": 1.5226,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 1.5226（-2.33%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "date": "2026-11-13",
+      "nav": 2.4441,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 2.4441（-5.51%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "date": "2026-11-13",
+      "nav": 1.9231,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 1.9231（+1.57%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110051",
+      "name": "易方达安和中短债债券A",
+      "date": "2026-11-13",
+      "nav": 1.0534,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 1.0534（-0.05%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "040040",
+      "name": "华安纯债债券A",
+      "date": "2026-11-13",
+      "nav": 1.0803,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 1.0803（-0.11%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000216",
+      "name": "华安黄金易ETF联接A",
+      "date": "2026-11-13",
+      "nav": 2.8944,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-13T22:44:17+08:00",
+      "source": "2026-11-13正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-13官方单位净值 2.8944（-1.64%；较11-12官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "date": "2026-11-16",
+      "nav": 1.7197,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 1.7197（+1.66%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "001594",
+      "name": "天弘中证银行ETF联接A",
+      "date": "2026-11-16",
+      "nav": 1.9935,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 1.9935（+1.81%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "date": "2026-11-16",
+      "nav": 1.6513,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 1.6513（-0.84%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110031",
+      "name": "易方达恒生国企ETF联接A",
+      "date": "2026-11-16",
+      "nav": 0.977,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 0.9770（+0.50%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "date": "2026-11-16",
+      "nav": 1.4408,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 1.4408（-5.37%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "date": "2026-11-16",
+      "nav": 2.2618,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 2.2618（-7.46%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "date": "2026-11-16",
+      "nav": 1.9449,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 1.9449（+1.13%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110051",
+      "name": "易方达安和中短债债券A",
+      "date": "2026-11-16",
+      "nav": 1.0531,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 1.0531（-0.03%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "040040",
+      "name": "华安纯债债券A",
+      "date": "2026-11-16",
+      "nav": 1.079,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 1.0790（-0.12%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000216",
+      "name": "华安黄金易ETF联接A",
+      "date": "2026-11-16",
+      "nav": 2.8666,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-16T22:42:42+08:00",
+      "source": "2026-11-16正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-16官方单位净值 2.8666（-0.96%；较11-13官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "date": "2026-11-17",
+      "nav": 1.7207,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 1.7207（+0.06%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "001594",
+      "name": "天弘中证银行ETF联接A",
+      "date": "2026-11-17",
+      "nav": 1.9993,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 1.9993（+0.29%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "date": "2026-11-17",
+      "nav": 1.6498,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 1.6498（-0.09%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110031",
+      "name": "易方达恒生国企ETF联接A",
+      "date": "2026-11-17",
+      "nav": 0.9678,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 0.9678（-0.94%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "date": "2026-11-17",
+      "nav": 1.453,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 1.4530（+0.85%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "date": "2026-11-17",
+      "nav": 2.2152,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 2.2152（-2.06%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "date": "2026-11-17",
+      "nav": 1.951,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 1.9510（+0.31%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000216",
+      "name": "华安黄金易ETF联接A",
+      "date": "2026-11-17",
+      "nav": 2.876,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 2.8760（+0.33%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110051",
+      "name": "易方达安和中短债债券A",
+      "date": "2026-11-17",
+      "nav": 1.0533,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 1.0533（+0.02%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "040040",
+      "name": "华安纯债债券A",
+      "date": "2026-11-17",
+      "nav": 1.0802,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-17T22:42:47+08:00",
+      "source": "2026-11-17正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-17官方单位净值 1.0802（+0.11%；较11-16官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "date": "2026-11-18",
+      "nav": 1.7252,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 1.7252（+0.26%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "001594",
+      "name": "天弘中证银行ETF联接A",
+      "date": "2026-11-18",
+      "nav": 1.9937,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 1.9937（-0.28%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "date": "2026-11-18",
+      "nav": 1.6526,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 1.6526（+0.17%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110031",
+      "name": "易方达恒生国企ETF联接A",
+      "date": "2026-11-18",
+      "nav": 0.9596,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 0.9596（-0.85%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "date": "2026-11-18",
+      "nav": 1.4825,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 1.4825（+2.03%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "date": "2026-11-18",
+      "nav": 2.2468,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 2.2468（+1.43%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "date": "2026-11-18",
+      "nav": 1.9399,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 1.9399（-0.57%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110051",
+      "name": "易方达安和中短债债券A",
+      "date": "2026-11-18",
+      "nav": 1.0534,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 1.0534（+0.01%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "040040",
+      "name": "华安纯债债券A",
+      "date": "2026-11-18",
+      "nav": 1.0806,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 1.0806（+0.04%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000216",
+      "name": "华安黄金易ETF联接A",
+      "date": "2026-11-18",
+      "nav": 2.8035,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-18T22:42:53+08:00",
+      "source": "2026-11-18正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-18官方单位净值 2.8035（-2.52%；较11-17官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007466",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "nav": 1.7237,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 1.7237（-0.09%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "001594",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "天弘中证银行ETF联接A",
+      "nav": 1.9921,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 1.9921（-0.08%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110020",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "易方达沪深300ETF联接A",
+      "nav": 1.6529,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 1.6529（+0.02%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110031",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "易方达恒生国企ETF联接A",
+      "nav": 0.9429,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 0.9429（-1.74%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "008887",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "nav": 1.5009,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 1.5009（+1.24%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007817",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "nav": 2.2384,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 2.2384（-0.37%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000248",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "汇添富中证主要消费ETF联接A",
+      "nav": 1.9427,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 1.9427（+0.14%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110051",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "易方达安和中短债债券A",
+      "nav": 1.0536,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 1.0536（+0.02%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "040040",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "华安纯债债券A",
+      "nav": 1.0816,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 1.0816（+0.09%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000216",
+      "date": "2026-11-19",
+      "marked_at": "2026-11-19T22:46:23+08:00",
+      "name": "华安黄金易ETF联接A",
+      "nav": 2.7716,
+      "nav_type": "official",
+      "note": "2026-11-19官方单位净值 2.7716（-1.14%；较11-18官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-19正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007466",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "nav": 1.7296,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 1.7296（+0.34%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "001594",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "天弘中证银行ETF联接A",
+      "nav": 2.0167,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 2.0167（+1.23%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110020",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "易方达沪深300ETF联接A",
+      "nav": 1.6408,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 1.6408（-0.73%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110031",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "易方达恒生国企ETF联接A",
+      "nav": 0.9277,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 0.9277（-1.61%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "008887",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "nav": 1.4481,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 1.4481（-3.52%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007817",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "nav": 2.1414,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 2.1414（-4.33%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000248",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "汇添富中证主要消费ETF联接A",
+      "nav": 1.9352,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 1.9352（-0.39%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000216",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "华安黄金易ETF联接A",
+      "nav": 2.6421,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 2.6421（-4.67%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110051",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "易方达安和中短债债券A",
+      "nav": 1.0536,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 1.0536（0.00%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "040040",
+      "date": "2026-11-20",
+      "marked_at": "2026-11-20T22:44:27+08:00",
+      "name": "华安纯债债券A",
+      "nav": 1.0821,
+      "nav_type": "official",
+      "note": "2026-11-20官方单位净值 1.0821（+0.05%；较11-19官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-20正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007466",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "nav": 1.7118,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 1.7118（-1.03%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "001594",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "天弘中证银行ETF联接A",
+      "nav": 2.0011,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 2.0011（-0.77%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110020",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "易方达沪深300ETF联接A",
+      "nav": 1.643,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 1.6430（+0.13%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110031",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "易方达恒生国企ETF联接A",
+      "nav": 0.9246,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 0.9246（-0.33%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "008887",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "nav": 1.4418,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 1.4418（-0.44%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007817",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "nav": 2.2392,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 2.2392（+4.57%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000248",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "汇添富中证主要消费ETF联接A",
+      "nav": 1.9295,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 1.9295（-0.29%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000216",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "华安黄金易ETF联接A",
+      "nav": 2.6976,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 2.6976（+2.10%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110051",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "易方达安和中短债债券A",
+      "nav": 1.0536,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 1.0536（0.00%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "040040",
+      "date": "2026-11-23",
+      "marked_at": "2026-11-23T22:49:00+08:00",
+      "name": "华安纯债债券A",
+      "nav": 1.0821,
+      "nav_type": "official",
+      "note": "2026-11-23官方单位净值 1.0821（0.00%；较11-20官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-23正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007466",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "nav": 1.7058,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 1.7058（-0.35%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "001594",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "天弘中证银行ETF联接A",
+      "nav": 2.0076,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 2.0076（+0.32%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110020",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "易方达沪深300ETF联接A",
+      "nav": 1.6451,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 1.6451（+0.13%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110031",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "易方达恒生国企ETF联接A",
+      "nav": 0.9154,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 0.9154（-1.00%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "008887",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "nav": 1.4616,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 1.4616（+1.37%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007817",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "nav": 2.2616,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 2.2616（+1.00%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000248",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "汇添富中证主要消费ETF联接A",
+      "nav": 1.9271,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 1.9271（-0.12%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000216",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "华安黄金易ETF联接A",
+      "nav": 2.6879,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 2.6879（-0.36%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110051",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "易方达安和中短债债券A",
+      "nav": 1.0536,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 1.0536（0.00%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "040040",
+      "date": "2026-11-24",
+      "marked_at": "2026-11-24T22:47:56+08:00",
+      "name": "华安纯债债券A",
+      "nav": 1.0822,
+      "nav_type": "official",
+      "note": "2026-11-24官方单位净值 1.0822（+0.01%；较11-23官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-24正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007466",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "nav": 1.704,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 1.7040（-0.11%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "001594",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "天弘中证银行ETF联接A",
+      "nav": 2.0093,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 2.0093（+0.08%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110020",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "易方达沪深300ETF联接A",
+      "nav": 1.6191,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 1.6191（-1.58%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110031",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "易方达恒生国企ETF联接A",
+      "nav": 0.907,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 0.9070（-0.92%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "008887",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "nav": 1.3734,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 1.3734（-6.03%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "007817",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "nav": 2.2009,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 2.2009（-2.68%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000248",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "汇添富中证主要消费ETF联接A",
+      "nav": 1.9307,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 1.9307（+0.19%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "000216",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "华安黄金易ETF联接A",
+      "nav": 2.6174,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 2.6174（-2.62%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "110051",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "易方达安和中短债债券A",
+      "nav": 1.0534,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 1.0534（-0.02%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "awaiting_official_nav": false,
+      "code": "040040",
+      "date": "2026-11-25",
+      "marked_at": "2026-11-25T22:40:42+08:00",
+      "name": "华安纯债债券A",
+      "nav": 1.0813,
+      "nav_type": "official",
+      "note": "2026-11-25官方单位净值 1.0813（-0.08%；较11-24官方）。东财lsjz与新浪f_交叉核对一致。",
+      "source": "2026-11-25正式单位净值；东财lsjz API与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "date": "2026-11-26",
+      "nav": 1.7158,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 1.7158（+0.69%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "001594",
+      "name": "天弘中证银行ETF联接A",
+      "date": "2026-11-26",
+      "nav": 2.0234,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 2.0234（+0.70%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "date": "2026-11-26",
+      "nav": 1.6199,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 1.6199（+0.05%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110031",
+      "name": "易方达恒生国企ETF联接A",
+      "date": "2026-11-26",
+      "nav": 0.92,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 0.9200（+1.43%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "date": "2026-11-26",
+      "nav": 1.3544,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 1.3544（-1.38%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "date": "2026-11-26",
+      "nav": 2.2467,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 2.2467（+2.08%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "date": "2026-11-26",
+      "nav": 1.9087,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 1.9087（-1.14%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000216",
+      "name": "华安黄金易ETF联接A",
+      "date": "2026-11-26",
+      "nav": 2.6448,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 2.6448（+1.05%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110051",
+      "name": "易方达安和中短债债券A",
+      "date": "2026-11-26",
+      "nav": 1.0532,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 1.0532（-0.02%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "040040",
+      "name": "华安纯债债券A",
+      "date": "2026-11-26",
+      "nav": 1.0806,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-26T22:48:37+08:00",
+      "source": "2026-11-26正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-26官方单位净值 1.0806（-0.06%；较11-25官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "date": "2026-11-27",
+      "nav": 1.6991,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 1.6991（-0.97%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "001594",
+      "name": "天弘中证银行ETF联接A",
+      "date": "2026-11-27",
+      "nav": 1.9903,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 1.9903（-1.64%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "date": "2026-11-27",
+      "nav": 1.6849,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 1.6849（+4.01%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110031",
+      "name": "易方达恒生国企ETF联接A",
+      "date": "2026-11-27",
+      "nav": 0.9376,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 0.9376（+1.91%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "date": "2026-11-27",
+      "nav": 1.5504,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 1.5504（+14.47%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "date": "2026-11-27",
+      "nav": 2.5197,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 2.5197（+12.15%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "date": "2026-11-27",
+      "nav": 1.9092,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 1.9092（+0.03%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "000216",
+      "name": "华安黄金易ETF联接A",
+      "date": "2026-11-27",
+      "nav": 2.7062,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 2.7062（+2.32%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "110051",
+      "name": "易方达安和中短债债券A",
+      "date": "2026-11-27",
+      "nav": 1.0529,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 1.0529（-0.03%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "040040",
+      "name": "华安纯债债券A",
+      "date": "2026-11-27",
+      "nav": 1.0797,
+      "nav_type": "official",
+      "awaiting_official_nav": false,
+      "marked_at": "2026-11-27T22:48:23+08:00",
+      "source": "2026-11-27正式单位净值；东财lsjz API与新浪f_交叉核对一致。",
+      "note": "2026-11-27官方单位净值 1.0797（-0.08%；较11-26官方）。东财lsjz与新浪f_交叉核对一致。"
+    },
+    {
+      "code": "007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "date": "2026-11-30",
+      "nav": 1.6909,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "2026-11-30临时估算 1.6909（-0.48%；相关ETF 512890 收盘1.241/前收1.247 × 11-27官方1.6991）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。"
+    },
+    {
+      "code": "001594",
+      "name": "天弘中证银行ETF联接A",
+      "date": "2026-11-30",
+      "nav": 1.9663,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "2026-11-30临时估算 1.9663（-1.20%；相关ETF 512800 收盘0.902/前收0.913 × 11-27官方1.9903）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "date": "2026-11-30",
+      "nav": 1.6953,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "2026-11-30临时估算 1.6953（+0.62%；相关ETF 510310 收盘4.067/前收4.042 × 11-27官方1.6849）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。"
+    },
+    {
+      "code": "110031",
+      "name": "易方达恒生国企ETF联接A",
+      "date": "2026-11-30",
+      "nav": 0.9476,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "2026-11-30临时估算 0.9476（+1.07%；相关ETF 510900 收盘0.945/前收0.935 × 11-27官方0.9376）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。"
+    },
+    {
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "date": "2026-11-30",
+      "nav": 1.7058,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "2026-11-30临时估算 1.7058（+10.02%；相关ETF 512760 收盘0.911/前收0.828 × 11-27官方1.5504）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。"
+    },
+    {
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "date": "2026-11-30",
+      "nav": 2.7352,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "2026-11-30临时估算 2.7352（+8.55%；相关ETF 515880 收盘0.457/前收0.421 × 11-27官方2.5197）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。"
+    },
+    {
+      "code": "000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "date": "2026-11-30",
+      "nav": 1.9092,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "2026-11-30临时估算 1.9092（0.00%；相关ETF 159928 收盘0.695/前收0.695 × 11-27官方1.9092）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。"
+    },
+    {
+      "code": "000216",
+      "name": "华安黄金易ETF联接A",
+      "date": "2026-11-30",
+      "nav": 2.7066,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "2026-11-30临时估算 2.7066（+0.01%；相关ETF 518880 收盘7.442/前收7.441 × 11-27官方2.7062）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。"
+    },
+    {
+      "code": "110051",
+      "name": "易方达安和中短债债券A",
+      "date": "2026-11-30",
+      "nav": 1.0529,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "债基下午沿用2026-11-27官方单位净值 1.0529。正式单位净值尚未公布。"
+    },
+    {
+      "code": "040040",
+      "name": "华安纯债债券A",
+      "date": "2026-11-30",
+      "nav": 1.0797,
+      "nav_type": "estimated",
+      "awaiting_official_nav": true,
+      "marked_at": "2026-11-30T15:26:00+08:00",
+      "source": "2026-11-30临时估算：相关ETF收盘×2026-11-27官方净值（债基沿用11-27官方）。新浪hq与腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败。新浪f_与东财lsjz仍为2026-11-27。",
+      "note": "债基下午沿用2026-11-27官方单位净值 1.0797。正式单位净值尚未公布。"
+    }
+  ],
+  "trades": [
+    {
+      "code": "007466",
+      "name": "华泰柏瑞中证红利低波ETF联接A",
+      "amount": 4500,
+      "theme": "红利低波",
+      "note": "大本营30%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "李大霄",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T10:55+08:00",
+      "confirmed_nav": 1.6646,
+      "shares": 2703.3522,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "001594",
+      "name": "天弘中证银行ETF联接A",
+      "amount": 3000,
+      "theme": "银行",
+      "note": "20%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "李大霄",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T10:55+08:00",
+      "confirmed_nav": 1.9005,
+      "shares": 1578.532,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "amount": 1500,
+      "theme": "A股宽基",
+      "note": "10%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "李大霄",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T10:55+08:00",
+      "confirmed_nav": 1.703,
+      "shares": 880.7986,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "110031",
+      "name": "易方达恒生国企ETF联接A",
+      "amount": 1500,
+      "theme": "港股H",
+      "note": "先H后A 10%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "李大霄",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T10:55+08:00",
+      "confirmed_nav": 1.0226,
+      "shares": 1466.8492,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "amount": 4500,
+      "theme": "半导体",
+      "note": "卡点主仓30%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "Serenity",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T10:55+08:00",
+      "confirmed_nav": 1.5207,
+      "shares": 2959.1635,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "amount": 3000,
+      "theme": "通信设备",
+      "note": "光模块/通信β 20%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "Serenity",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T10:55+08:00",
+      "confirmed_nav": 2.5071,
+      "shares": 1196.6017,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "amount": 3000,
+      "theme": "A股宽基",
+      "note": "股袖套20%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "桥水全天候",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T11:00+08:00",
+      "confirmed_nav": 1.703,
+      "shares": 1761.5972,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "040040",
+      "name": "华安纯债债券A",
+      "amount": 7500,
+      "theme": "纯债",
+      "note": "债袖套50%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "桥水全天候",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T11:00+08:00",
+      "confirmed_nav": 1.0826,
+      "shares": 6927.7665,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "000216",
+      "name": "华安黄金易ETF联接A",
+      "amount": 2250,
+      "theme": "黄金",
+      "note": "金袖套15%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "桥水全天候",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T11:00+08:00",
+      "confirmed_nav": 3.0545,
+      "shares": 736.6181,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "110020",
+      "name": "易方达沪深300ETF联接A",
+      "amount": 4500,
+      "theme": "A股宽基",
+      "note": "生产性宽基30%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "巴菲特",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T11:05+08:00",
+      "confirmed_nav": 1.703,
+      "shares": 2642.3958,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "000248",
+      "name": "汇添富中证主要消费ETF联接A",
+      "amount": 3000,
+      "theme": "主要消费",
+      "note": "消费特许20%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "巴菲特",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T11:05+08:00",
+      "confirmed_nav": 1.9358,
+      "shares": 1549.7469,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "code": "110051",
+      "name": "易方达安和中短债债券A",
+      "amount": 1500,
+      "theme": "中短债",
+      "note": "流动性10%；确认净值 as_of 2026-11-05（11-06当日未公布）",
+      "player": "巴菲特",
+      "side": "buy",
+      "status": "filled",
+      "submitted": "2026-11-06T11:05+08:00",
+      "confirmed_nav": 1.0543,
+      "shares": 1422.7449,
+      "confirmed_at": "2026-11-06T15:35:00+08:00"
+    },
+    {
+      "player": "Serenity",
+      "side": "buy",
+      "code": "007817",
+      "name": "国泰中证全指通信设备ETF联接A",
+      "amount": 1000,
+      "theme": "通信设备",
+      "status": "filled",
+      "submitted": "2026-11-16T14:19+08:00",
+      "shares": 442.1257,
+      "confirmed_nav": 2.2618,
+      "confirmed_at": "2026-11-17T15:31:25+08:00",
+      "note": "加仓通信设备；已按2026-11-16官方单位净值2.2618于11-17下午日结确认份额442.1257份。理由：通信主题估相对成本约−10.2%，按−10%回撤档加一小批；008887未到档不加。"
+    },
+    {
+      "player": "Serenity",
+      "side": "buy",
+      "code": "008887",
+      "name": "华夏国证半导体芯片ETF联接A",
+      "amount": 1000,
+      "theme": "半导体",
+      "status": "filled",
+      "submitted": "2026-11-25T15:37+08:00",
+      "shares": 738.3343,
+      "confirmed_nav": 1.3544,
+      "confirmed_at": "2026-11-27T15:32:46+08:00",
+      "note": "加仓半导体；已按2026-11-26官方单位净值1.3544于11-27下午日结确认份额738.3343份。盘后下单（2026-11-25 15:37），按T日（11-26）官方净值确认，不使用今日估算。理由：008887估@1.3619相对成本1.5207约−10.4%，首次触及−10%回撤档加一小批；论点未坏；007817已执行过−10%档本轮不加；现金留待−20/−30。"
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-11-06",
+      "settled_at": "2026-11-06T15:35:00+08:00",
+      "ranking": [
+        {
+          "player": "桥水全天候",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 2250,
+          "holdings_value": 12750,
+          "rank": 1
+        },
+        {
+          "player": "李大霄",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 4500,
+          "holdings_value": 10500,
+          "rank": 2
+        },
+        {
+          "player": "巴菲特",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 6000,
+          "holdings_value": 9000,
+          "rank": 3
+        },
+        {
+          "player": "Serenity",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 7500,
+          "holdings_value": 7500,
+          "rank": 4
+        },
+        {
+          "player": "徐冲浪",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 15000,
+          "holdings_value": 0,
+          "rank": 5
+        }
+      ],
+      "notes": "首日确认 pending 申购份额；净值用 2026-11-05（当日未公布）；确认12笔",
+      "nav_as_of": "2026-11-05"
+    },
+    {
+      "date": "2026-11-09",
+      "settled_at": "2026-11-09T23:55:59+08:00",
+      "ranking": [
+        {
+          "player": "李大霄",
+          "nav": 15083.38,
+          "return_pct": 0.00555867,
+          "cash": 4500,
+          "holdings_value": 10583.38,
+          "rank": 1
+        },
+        {
+          "player": "徐冲浪",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 15000,
+          "holdings_value": 0,
+          "rank": 2
+        },
+        {
+          "player": "桥水全天候",
+          "nav": 14959.72,
+          "return_pct": -0.00268533,
+          "cash": 2250,
+          "holdings_value": 12709.72,
+          "rank": 3
+        },
+        {
+          "player": "巴菲特",
+          "nav": 14929.14,
+          "return_pct": -0.004724,
+          "cash": 6000,
+          "holdings_value": 8929.14,
+          "rank": 4
+        },
+        {
+          "player": "Serenity",
+          "nav": 14762.78,
+          "return_pct": -0.01581467,
+          "cash": 7500,
+          "holdings_value": 7262.78,
+          "rank": 5
+        }
+      ],
+      "notes": "晚间补更：2026-11-09正式单位净值已齐；无新pending，仅持仓重估，不成交。全部10只基金（含QDII 110031、黄金000216）改用已公布的2026-11-09单位净值。来源：东财pingzhongdata+lsjz API交叉核对。周末11-07/11-08休市，无新调仓。排名：1.李大霄¥15083.38 → 2.徐冲浪¥15000.00 → 3.桥水全天候¥14959.72 → 4.巴菲特¥14929.14 → 5.Serenity¥14762.78。",
+      "nav_as_of": "2026-11-09"
+    },
+    {
+      "date": "2026-11-10",
+      "settled_at": "2026-11-10T15:47:11+08:00",
+      "ranking": [
+        {
+          "player": "李大霄",
+          "nav": 15078.4,
+          "return_pct": 0.00522667,
+          "cash": 4500,
+          "holdings_value": 10578.4,
+          "rank": 1
+        },
+        {
+          "player": "徐冲浪",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 15000,
+          "holdings_value": 0,
+          "rank": 2
+        },
+        {
+          "player": "桥水全天候",
+          "nav": 14968.2,
+          "return_pct": -0.00212,
+          "cash": 2250,
+          "holdings_value": 12718.2,
+          "rank": 3
+        },
+        {
+          "player": "巴菲特",
+          "nav": 14924.06,
+          "return_pct": -0.00506267,
+          "cash": 6000,
+          "holdings_value": 8924.06,
+          "rank": 4
+        },
+        {
+          "player": "Serenity",
+          "nav": 14899.69,
+          "return_pct": -0.00668733,
+          "cash": 7500,
+          "holdings_value": 7399.69,
+          "rank": 5
+        }
+      ],
+      "notes": "临时日结（参考估算净值/相关ETF收盘，待晚间官方净值补更）。无新pending，交易仍12笔filled，仅持仓重估，不成交、不改份额/成本。2026-11-10官方单位净值尚未公布（东财lsjz + pingzhongdata + 新浪f_ + 腾讯交叉核对，最新官方均为2026-11-09）。东财已下线指数基金净值估算功能（fundgz 404/页面提示），故股票型/QDII/黄金联接改用相关ETF今日收盘涨跌幅×昨日官方净值：007466←512890(-0.40%); 001594←512800(+0.45%); 110020←510310(+0.07%，侧边510300 +0.12%); 110031←510900(-0.10%); 008887←512760(+1.20%); 007817←515880(+2.91%); 000248←159928(-0.28%); 000216←518880(+0.27%)。债基110051、040040无估算/无对应ETF，沿用2026-11-09官方净值。排名：1.李大霄¥15078.40 → 2.徐冲浪¥15000.00 → 3.桥水全天候¥14968.20 → 4.巴菲特¥14924.06 → 5.Serenity¥14899.69。",
+      "nav_as_of": "估算 2026-11-10（相关ETF收盘参考；债基沿用2026-11-09官方）"
+    },
+    {
+      "date": "2026-11-11",
+      "settled_at": "2026-11-11T23:56:20+08:00",
+      "ranking": [
+        {
+          "player": "Serenity",
+          "nav": 15237.79,
+          "return_pct": 0.01585267,
+          "cash": 7500,
+          "holdings_value": 7737.79,
+          "rank": 1
+        },
+        {
+          "player": "李大霄",
+          "nav": 15013.19,
+          "return_pct": 0.00087933,
+          "cash": 4500,
+          "holdings_value": 10513.19,
+          "rank": 2
+        },
+        {
+          "player": "徐冲浪",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 15000,
+          "holdings_value": 0,
+          "rank": 3
+        },
+        {
+          "player": "桥水全天候",
+          "nav": 14944.53,
+          "return_pct": -0.003698,
+          "cash": 2250,
+          "holdings_value": 12694.53,
+          "rank": 4
+        },
+        {
+          "player": "巴菲特",
+          "nav": 14886.62,
+          "return_pct": -0.00755867,
+          "cash": 6000,
+          "holdings_value": 8886.62,
+          "rank": 5
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-11正式单位净值已齐，替换下午15:39临时估算（相关ETF收盘×11-10官方，债基沿用11-10官方）。无新pending，交易仍12笔filled，仅持仓重估，不成交、不改份额/成本。全部10只基金改用已公布的2026-11-11单位净值。来源：东财pingzhongdata Data_netWorthTrend、东财lsjz API与新浪f_交叉核对一致（007466 1.6724/-0.55%；001594 1.9244/-0.64%；110020 1.6890/+0.39%；110031 0.9999/-1.09%；008887 1.5383/+3.48%；007817 2.6623/+7.12%；000248 1.8866/-1.89%；110051 1.0542/-0.03%；040040 1.0823/-0.06%；000216 3.0155/-1.22%）。较下午临时估算：Serenity¥-3.72；李大霄+¥0.63；徐冲浪¥0.00；桥水全天候¥-3.25；巴菲特+¥6.76。较11-10正式净值：Serenity+¥364.96；李大霄¥-54.88；徐冲浪¥0.00；桥水全天候¥-20.62；巴菲特¥-39.24。排名：1.Serenity¥15237.79 → 2.李大霄¥15013.19 → 3.徐冲浪¥15000.00 → 4.桥水全天候¥14944.53 → 5.巴菲特¥14886.62。",
+      "nav_as_of": "2026-11-11"
+    },
+    {
+      "date": "2026-11-12",
+      "settled_at": "2026-11-12T22:43:40+08:00",
+      "ranking": [
+        {
+          "player": "Serenity",
+          "nav": 15208.29,
+          "return_pct": 0.013886,
+          "cash": 7500,
+          "holdings_value": 7708.29,
+          "rank": 1
+        },
+        {
+          "player": "徐冲浪",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 15000,
+          "holdings_value": 0,
+          "rank": 2
+        },
+        {
+          "player": "李大霄",
+          "nav": 14989.89,
+          "return_pct": -0.000674,
+          "cash": 4500,
+          "holdings_value": 10489.89,
+          "rank": 3
+        },
+        {
+          "player": "巴菲特",
+          "nav": 14863.28,
+          "return_pct": -0.00911467,
+          "cash": 6000,
+          "holdings_value": 8863.28,
+          "rank": 4
+        },
+        {
+          "player": "桥水全天候",
+          "nav": 14863.17,
+          "return_pct": -0.009122,
+          "cash": 2250,
+          "holdings_value": 12613.17,
+          "rank": 5
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-12正式单位净值已齐，替换下午15:37临时估算（相关ETF收盘×11-11官方，债基沿用11-11官方）。无新pending，交易仍12笔filled，仅持仓重估，不成交、不改份额/成本。全部10只基金改用已公布的2026-11-12单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.6713/-0.07%；001594 1.9312/+0.35%；110020 1.6764/-0.75%；110031 0.9863/-1.36%；008887 1.5589/+1.34%；007817 2.5867/-2.84%；000248 1.8933/+0.36%；110051 1.0539/-0.03%；040040 1.0815/-0.07%；000216 2.9427/-2.41%）。较下午临时估算：Serenity+¥55.20；徐冲浪+¥0.00；李大霄+¥11.25；巴菲特¥-0.49；桥水全天候¥-0.10。较11-11正式净值：Serenity¥-29.50；徐冲浪+¥0.00；李大霄¥-23.30；巴菲特¥-23.34；桥水全天候¥-81.36。排名：1.Serenity¥15208.29 → 2.徐冲浪¥15000.00 → 3.李大霄¥14989.89 → 4.巴菲特¥14863.28 → 5.桥水全天候¥14863.17。",
+      "nav_as_of": "2026-11-12"
+    },
+    {
+      "date": "2026-11-13",
+      "settled_at": "2026-11-13T22:44:17+08:00",
+      "ranking": [
+        {
+          "player": "李大霄",
+          "nav": 15056.89,
+          "return_pct": 0.00379267,
+          "cash": 4500,
+          "holdings_value": 10556.89,
+          "rank": 1
+        },
+        {
+          "player": "徐冲浪",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 15000,
+          "holdings_value": 0,
+          "rank": 2
+        },
+        {
+          "player": "Serenity",
+          "nav": 14930.23,
+          "return_pct": -0.00465133,
+          "cash": 7500,
+          "holdings_value": 7430.23,
+          "rank": 3
+        },
+        {
+          "player": "巴菲特",
+          "nav": 14879.42,
+          "return_pct": -0.00803867,
+          "cash": 6000,
+          "holdings_value": 8879.42,
+          "rank": 4
+        },
+        {
+          "player": "桥水全天候",
+          "nav": 14799.73,
+          "return_pct": -0.01335133,
+          "cash": 2250,
+          "holdings_value": 12549.73,
+          "rank": 5
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-13正式单位净值已齐，替换下午15:37临时估算（相关ETF收盘×11-12官方，债基沿用11-12官方）。无新pending，交易仍12笔filled，仅持仓重估，不成交、不改份额/成本。全部10只基金改用已公布的2026-11-13单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.6917/+1.22%；001594 1.9581/+1.39%；110020 1.6653/-0.66%；110031 0.9721/-1.44%；008887 1.5226/-2.33%；007817 2.4441/-5.51%；000248 1.9231/+1.57%；110051 1.0534/-0.05%；040040 1.0803/-0.11%；000216 2.8944/-1.64%）。较下午临时估算：李大霄¥-4.96；徐冲浪+¥0.00；Serenity¥-18.43；巴菲特¥-2.61；桥水全天候¥-6.81。较11-12正式净值：李大霄+¥67.00升至第1；徐冲浪+¥0.00仍第2；Serenity¥-278.06由第1降至第3；巴菲特+¥16.14仍第4；桥水全天候¥-63.44仍第5。排名：1.李大霄¥15056.89 → 2.徐冲浪¥15000.00 → 3.Serenity¥14930.23 → 4.巴菲特¥14879.42 → 5.桥水全天候¥14799.73。",
+      "nav_as_of": "2026-11-13"
+    },
+    {
+      "date": "2026-11-16",
+      "nav_as_of": "2026-11-16",
+      "notes": "晚间官方净值补更：2026-11-16正式单位净值已齐，替换下午15:27临时估算（相关ETF收盘×11-13官方，债基沿用11-13官方）。Serenity 007817加仓¥1000仍为 pending_nav，本轮只重估已确认持仓，不成交、不改份额/成本/现金或交易记录（确认前可撤销）。全部10只基金改用已公布的2026-11-16单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7197/+1.66%；001594 1.9935/+1.81%；110020 1.6513/-0.84%；110031 0.9770/+0.50%；008887 1.4408/-5.37%；007817 2.2618/-7.46%；000248 1.9449/+1.13%；110051 1.0531/-0.03%；040040 1.0790/-0.12%；000216 2.8666/-0.96%）。较下午临时估算：李大霄¥-2.10；徐冲浪+¥0.00；巴菲特¥-4.29；桥水全天候¥-4.62；Serenity+¥29.37。较11-13正式净值：李大霄+¥126.43仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-3.64由第4升至第3；桥水全天候¥-54.15由第5升至第4；Serenity¥-460.20由第3降至第5。排名：1.李大霄¥15183.32 → 2.徐冲浪¥15000.00 → 3.巴菲特¥14875.78 → 4.桥水全天候¥14745.58 → 5.Serenity¥14470.03。",
+      "ranking": [
+        {
+          "cash": 4500,
+          "holdings_value": 10683.32,
+          "nav": 15183.32,
+          "player": "李大霄",
+          "rank": 1,
+          "return_pct": 0.01222133
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 2,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8875.78,
+          "nav": 14875.78,
+          "player": "巴菲特",
+          "rank": 3,
+          "return_pct": -0.00828133
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12495.58,
+          "nav": 14745.58,
+          "player": "桥水全天候",
+          "rank": 4,
+          "return_pct": -0.01696133
+        },
+        {
+          "cash": 6500,
+          "holdings_value": 6970.03,
+          "nav": 14470.03,
+          "player": "Serenity",
+          "rank": 5,
+          "return_pct": -0.03533133
+        }
+      ],
+      "settled_at": "2026-11-16T22:42:42+08:00"
+    },
+    {
+      "date": "2026-11-17",
+      "settled_at": "2026-11-17T22:42:47+08:00",
+      "ranking": [
+        {
+          "player": "李大霄",
+          "nav": 15180.38,
+          "return_pct": 0.01202533,
+          "cash": 4500,
+          "holdings_value": 10680.38,
+          "rank": 1
+        },
+        {
+          "player": "徐冲浪",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 15000,
+          "holdings_value": 0,
+          "rank": 2
+        },
+        {
+          "player": "巴菲特",
+          "nav": 14881.56,
+          "return_pct": -0.007896,
+          "cash": 6000,
+          "holdings_value": 8881.56,
+          "rank": 3
+        },
+        {
+          "player": "桥水全天候",
+          "nav": 14758.16,
+          "return_pct": -0.01612267,
+          "cash": 2250,
+          "holdings_value": 12508.16,
+          "rank": 4
+        },
+        {
+          "player": "Serenity",
+          "nav": 14429.77,
+          "return_pct": -0.03801533,
+          "cash": 6500,
+          "holdings_value": 7929.77,
+          "rank": 5
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-17正式单位净值已齐，替换下午15:31临时估算（相关ETF收盘×11-16官方，债基沿用11-16官方）。无新成交（Serenity 007817加仓¥1000已于下午按11-16官方单位净值2.2618确认442.1257份，本轮只重估已确认持仓，不改份额/成本/现金或交易记录）。全部10只基金改用已公布的2026-11-17单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7207/+0.06%；001594 1.9993/+0.29%；110020 1.6498/-0.09%；110031 0.9678/-0.94%；008887 1.4530/+0.85%；007817 2.2152/-2.06%；000248 1.9510/+0.31%；110051 1.0533/+0.02%；040040 1.0802/+0.11%；000216 2.8760/+0.33%）。较下午临时估算：李大霄+¥13.40；徐冲浪+¥0.00；巴菲特+¥9.22；桥水全天候+¥2.79；Serenity¥-16.21。较11-16正式净值：李大霄¥-2.94仍第1；徐冲浪+¥0.00仍第2；巴菲特+¥5.78仍第3；桥水全天候+¥12.58仍第4；Serenity¥-40.26仍第5（007817加仓已计入）。排名：1.李大霄¥15180.38 → 2.徐冲浪¥15000.00 → 3.巴菲特¥14881.56 → 4.桥水全天候¥14758.16 → 5.Serenity¥14429.77。",
+      "nav_as_of": "2026-11-17"
+    },
+    {
+      "date": "2026-11-18",
+      "settled_at": "2026-11-18T22:42:53+08:00",
+      "ranking": [
+        {
+          "player": "李大霄",
+          "nav": 15174.14,
+          "return_pct": 0.01160933,
+          "cash": 4500,
+          "holdings_value": 10674.14,
+          "rank": 1
+        },
+        {
+          "player": "徐冲浪",
+          "nav": 15000,
+          "return_pct": 0,
+          "cash": 15000,
+          "holdings_value": 0,
+          "rank": 2
+        },
+        {
+          "player": "巴菲特",
+          "nav": 14871.89,
+          "return_pct": -0.00854067,
+          "cash": 6000,
+          "holdings_value": 8871.89,
+          "rank": 3
+        },
+        {
+          "player": "桥水全天候",
+          "nav": 14712.47,
+          "return_pct": -0.01916867,
+          "cash": 2250,
+          "holdings_value": 12462.47,
+          "rank": 4
+        },
+        {
+          "player": "Serenity",
+          "nav": 14568.85,
+          "return_pct": -0.02874333,
+          "cash": 6500,
+          "holdings_value": 8068.85,
+          "rank": 5
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-18正式单位净值已齐，替换下午15:31临时估算（相关ETF收盘×11-17官方，债基沿用11-17官方）。无新成交、无pending申购；本轮只重估已确认持仓，不改份额/成本/现金或交易记录。全部10只基金改用已公布的2026-11-18单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7252(+0.26%)；001594 1.9937(-0.28%)；110020 1.6526(+0.17%)；110031 0.9596(-0.85%)；008887 1.4825(+2.03%)；007817 2.2468(+1.43%)；000248 1.9399(-0.57%)；110051 1.0534(+0.01%)；040040 1.0806(+0.04%)；000216 2.8035(-2.52%)）。较下午临时估算：李大霄¥-7.55；徐冲浪+¥0.00；巴菲特¥-8.06；桥水全天候¥-2.12；Serenity+¥11.89。较11-17正式净值：李大霄¥-6.24仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-9.67仍第3；桥水全天候¥-45.69仍第4；Serenity+¥139.08仍第5。排名：1.李大霄¥15,174.14 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,871.89 → 4.桥水全天候¥14,712.47 → 5.Serenity¥14,568.85。",
+      "nav_as_of": "2026-11-18"
+    },
+    {
+      "date": "2026-11-19",
+      "settled_at": "2026-11-19T22:46:23+08:00",
+      "ranking": [
+        {
+          "cash": 4500,
+          "holdings_value": 10643.32,
+          "nav": 15143.32,
+          "player": "李大霄",
+          "rank": 1,
+          "return_pct": 0.00955467
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 2,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8877.31,
+          "nav": 14877.31,
+          "player": "巴菲特",
+          "rank": 3,
+          "return_pct": -0.00817933
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12446.42,
+          "nav": 14696.42,
+          "player": "桥水全天候",
+          "rank": 4,
+          "return_pct": -0.02023867
+        },
+        {
+          "cash": 6500,
+          "holdings_value": 8109.54,
+          "nav": 14609.54,
+          "player": "Serenity",
+          "rank": 5,
+          "return_pct": -0.02603067
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-19正式单位净值已齐，替换下午15:30临时估算（相关ETF收盘×11-18官方，债基沿用11-18官方）。无新成交、无pending申购；本轮只重估已确认持仓，不改份额/成本/现金或交易记录。全部10只基金改用已公布的2026-11-19单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7237(-0.09%)；001594 1.9921(-0.08%)；110020 1.6529(+0.02%)；110031 0.9429(-1.74%)；008887 1.5009(+1.24%)；007817 2.2384(-0.37%)；000248 1.9427(+0.14%)；110051 1.0536(+0.02%)；040040 1.0816(+0.09%)；000216 2.7716(-1.14%)）。较下午临时估算：李大霄+¥1.69；徐冲浪+¥0.00；巴菲特¥-7.61；桥水全天候+¥6.45；Serenity+¥2.02。较11-18正式净值：李大霄¥-30.82仍第1；徐冲浪+¥0.00仍第2；巴菲特+¥5.42仍第3；桥水全天候¥-16.05仍第4；Serenity+¥40.69仍第5。排名：1.李大霄¥15,143.32 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,877.31 → 4.桥水全天候¥14,696.42 → 5.Serenity¥14,609.54。",
+      "nav_as_of": "2026-11-19"
+    },
+    {
+      "date": "2026-11-20",
+      "settled_at": "2026-11-20T22:44:27+08:00",
+      "ranking": [
+        {
+          "cash": 4500,
+          "holdings_value": 10665.16,
+          "nav": 15165.16,
+          "player": "李大霄",
+          "rank": 1,
+          "return_pct": 0.01101067
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 2,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8833.71,
+          "nav": 14833.71,
+          "player": "巴菲特",
+          "rank": 3,
+          "return_pct": -0.011086
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12333.19,
+          "nav": 14583.19,
+          "player": "桥水全天候",
+          "rank": 4,
+          "return_pct": -0.02778733
+        },
+        {
+          "cash": 6500,
+          "holdings_value": 7794.33,
+          "nav": 14294.33,
+          "player": "Serenity",
+          "rank": 5,
+          "return_pct": -0.04704467
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-20正式单位净值已齐，替换下午15:28临时估算（相关ETF收盘×11-19官方，债基沿用11-19官方）。无新成交、无pending申购；本轮只重估已确认持仓，不改份额/成本/现金或交易记录。全部10只基金改用已公布的2026-11-20单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7296(+0.34%)；001594 2.0167(+1.23%)；110020 1.6408(-0.73%)；110031 0.9277(-1.61%)；008887 1.4481(-3.52%)；007817 2.1414(-4.33%)；000248 1.9352(-0.39%)；110051 1.0536(0.00%)；040040 1.0821(+0.05%)；000216 2.6421(-4.67%)）。较下午临时估算：李大霄+¥7.63；徐冲浪+¥0.00；巴菲特+¥24.14；桥水全天候+¥6.31；Serenity+¥43.45。较11-19正式净值：李大霄+¥21.84仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-43.60仍第3；桥水全天候¥-113.23仍第4；Serenity¥-315.21仍第5。排名：1.李大霄¥15,165.16 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,833.71 → 4.桥水全天候¥14,583.19 → 5.Serenity¥14,294.33。",
+      "nav_as_of": "2026-11-20"
+    },
+    {
+      "date": "2026-11-23",
+      "settled_at": "2026-11-23T22:49:00+08:00",
+      "ranking": [
+        {
+          "cash": 4500,
+          "holdings_value": 10589.8,
+          "nav": 15089.8,
+          "player": "李大霄",
+          "rank": 1,
+          "return_pct": 0.00598667
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 2,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8830.7,
+          "nav": 14830.7,
+          "player": "巴菲特",
+          "rank": 3,
+          "return_pct": -0.01128667
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12377.94,
+          "nav": 14627.94,
+          "player": "桥水全天候",
+          "rank": 4,
+          "return_pct": -0.024804
+        },
+        {
+          "cash": 6500,
+          "holdings_value": 7935.96,
+          "nav": 14435.96,
+          "player": "Serenity",
+          "rank": 5,
+          "return_pct": -0.03760267
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-23正式单位净值已齐，替换下午15:32临时估算（相关ETF收盘×11-20官方，债基沿用11-20官方）。无新成交、无pending申购；本轮只重估已确认持仓，不改份额/成本/现金或交易记录。全部10只基金改用已公布的2026-11-23单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7118(-1.03%)；001594 2.0011(-0.77%)；110020 1.6430(+0.13%)；110031 0.9246(-0.33%)；008887 1.4418(-0.44%)；007817 2.2392(+4.57%)；000248 1.9295(-0.29%)；110051 1.0536(0.00%)；040040 1.0821(0.00%)；000216 2.6976(+2.10%)）。较下午临时估算：李大霄+¥12.04；徐冲浪+¥0.00；巴菲特+¥3.39；桥水全天候+¥12.85；Serenity¥-53.22。较11-20正式净值：李大霄¥-75.36仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-3.01仍第3；桥水全天候+¥44.75仍第4；Serenity+¥141.63仍第5。排名：1.李大霄¥15,089.80 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,830.70 → 4.桥水全天候¥14,627.94 → 5.Serenity¥14,435.96。",
+      "nav_as_of": "2026-11-23"
+    },
+    {
+      "date": "2026-11-24",
+      "settled_at": "2026-11-24T22:47:56+08:00",
+      "ranking": [
+        {
+          "cash": 4500,
+          "holdings_value": 10572.19,
+          "nav": 15072.19,
+          "player": "李大霄",
+          "rank": 1,
+          "return_pct": 0.00481267
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 2,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8832.53,
+          "nav": 14832.53,
+          "player": "巴菲特",
+          "rank": 3,
+          "return_pct": -0.01116467
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12375.19,
+          "nav": 14625.19,
+          "player": "桥水全天候",
+          "rank": 4,
+          "return_pct": -0.02498733
+        },
+        {
+          "cash": 6500,
+          "holdings_value": 8031.26,
+          "nav": 14531.26,
+          "player": "Serenity",
+          "rank": 5,
+          "return_pct": -0.03124933
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-24正式单位净值已齐，替换下午15:23临时估算（相关ETF收盘×11-23官方，债基沿用11-23官方）。无新成交、无pending申购；本轮只重估已确认持仓，不改份额/成本/现金或交易记录。全部10只基金改用已公布的2026-11-24单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7058(-0.35%)；001594 2.0076(+0.32%)；110020 1.6451(+0.13%)；110031 0.9154(-1.00%)；008887 1.4616(+1.37%)；007817 2.2616(+1.00%)；000248 1.9271(-0.12%)；110051 1.0536(0.00%)；040040 1.0822(+0.01%)；000216 2.6879(-0.36%)）。较下午临时估算：李大霄¥-25.53；徐冲浪+¥0.00；巴菲特¥-13.44；桥水全天候¥-8.83；Serenity¥-2.19。较11-23正式净值：李大霄¥-17.61仍第1；徐冲浪+¥0.00仍第2；巴菲特+¥1.83仍第3；桥水全天候¥-2.75仍第4；Serenity+¥95.30仍第5。排名：1.李大霄¥15,072.19 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,832.53 → 4.桥水全天候¥14,625.19 → 5.Serenity¥14,531.26。",
+      "nav_as_of": "2026-11-24"
+    },
+    {
+      "date": "2026-11-25",
+      "settled_at": "2026-11-25T22:40:42+08:00",
+      "ranking": [
+        {
+          "cash": 4500,
+          "holdings_value": 10534.78,
+          "nav": 15034.78,
+          "player": "李大霄",
+          "rank": 1,
+          "return_pct": 0.00231867
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 2,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8769.12,
+          "nav": 14769.12,
+          "player": "巴菲特",
+          "rank": 3,
+          "return_pct": -0.015392
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12271.21,
+          "nav": 14521.21,
+          "player": "桥水全天候",
+          "rank": 4,
+          "return_pct": -0.03191933
+        },
+        {
+          "cash": 5500,
+          "holdings_value": 7670.8,
+          "nav": 14170.8,
+          "player": "Serenity",
+          "rank": 5,
+          "return_pct": -0.05528
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-25正式单位净值已齐，替换下午15:26临时估算（相关ETF收盘×11-24官方，债基下午沿用11-24官方）。无新成交；Serenity 008887买入¥1000仍为pending_nav（盘后挂单，待2026-11-26官方净值确认份额），本轮不改份额/成本/现金或交易记录，只重估已确认持仓。全部10只基金改用已公布的2026-11-25单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7040(-0.11%)；001594 2.0093(+0.08%)；110020 1.6191(-1.58%)；110031 0.9070(-0.92%)；008887 1.3734(-6.03%)；007817 2.2009(-2.68%)；000248 1.9307(+0.19%)；110051 1.0534(-0.02%)；040040 1.0813(-0.08%)；000216 2.6174(-2.62%)）。较下午临时估算：李大霄+¥1.23；徐冲浪+¥0.00；巴菲特+¥5.30；桥水全天候+¥1.27；Serenity+¥40.76。较11-24正式净值：李大霄¥-37.41仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-63.41仍第3；桥水全天候¥-103.98仍第4；Serenity¥-360.46仍第5。排名：1.李大霄¥15,034.78 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,769.12 → 4.桥水全天候¥14,521.21 → 5.Serenity¥14,170.80。",
+      "nav_as_of": "2026-11-25"
+    },
+    {
+      "date": "2026-11-26",
+      "settled_at": "2026-11-26T22:48:37+08:00",
+      "ranking": [
+        {
+          "cash": 4500,
+          "holdings_value": 10608.72,
+          "nav": 15108.72,
+          "player": "李大霄",
+          "rank": 1,
+          "return_pct": 0.007248
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 2,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8736.85,
+          "nav": 14736.85,
+          "player": "巴菲特",
+          "rank": 3,
+          "return_pct": -0.01754333
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12287.96,
+          "nav": 14537.96,
+          "player": "桥水全天候",
+          "rank": 4,
+          "return_pct": -0.03080267
+        },
+        {
+          "cash": 5500,
+          "holdings_value": 7689.62,
+          "nav": 14189.62,
+          "player": "Serenity",
+          "rank": 5,
+          "return_pct": -0.05402533
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-26正式单位净值已齐，替换下午15:25临时估算（相关ETF收盘×11-25官方，债基下午沿用11-25官方）。无新成交；Serenity 008887买入¥1000仍为pending_nav（盘后挂单，待2026-11-26官方净值确认份额），本轮不改份额/成本/现金或交易记录，只重估已确认持仓。全部10只基金改用已公布的2026-11-26单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7158(+0.69%)；001594 2.0234(+0.70%)；110020 1.6199(+0.05%)；110031 0.9200(+1.43%)；008887 1.3544(-1.38%)；007817 2.2467(+2.08%)；000248 1.9087(-1.14%)；110051 1.0532(-0.02%)；040040 1.0806(-0.06%)；000216 2.6448(+1.05%)）。较下午临时估算：李大霄+¥11.24；徐冲浪+¥0.00；巴菲特+¥20.39；桥水全天候¥-3.75；Serenity¥-14.23。较11-25正式净值：李大霄+¥73.94仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-32.27仍第3；桥水全天候+¥16.75仍第4；Serenity+¥18.82仍第5。排名：1.李大霄¥15,108.72 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,736.85 → 4.桥水全天候¥14,537.96 → 5.Serenity¥14,189.62。盘后Serenity挂单买入008887¥1000 pending_nav保持不变（本轮不确认份额），现金5500、invested_pending1000。",
+      "nav_as_of": "2026-11-26"
+    },
+    {
+      "date": "2026-11-27",
+      "settled_at": "2026-11-27T22:48:23+08:00",
+      "ranking": [
+        {
+          "cash": 5500,
+          "holdings_value": 9861.7,
+          "nav": 15361.7,
+          "player": "Serenity",
+          "rank": 1,
+          "return_pct": 0.02411333
+        },
+        {
+          "cash": 4500,
+          "holdings_value": 10594.4,
+          "nav": 15094.4,
+          "player": "李大霄",
+          "rank": 2,
+          "return_pct": 0.00629333
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 3,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8908.96,
+          "nav": 14908.96,
+          "player": "巴菲特",
+          "rank": 4,
+          "return_pct": -0.00606933
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12441.47,
+          "nav": 14691.47,
+          "player": "桥水全天候",
+          "rank": 5,
+          "return_pct": -0.02056867
+        }
+      ],
+      "notes": "晚间官方净值补更：2026-11-27正式单位净值已齐，替换下午15:32临时估算（相关ETF收盘×11-26官方，债基下午沿用11-26官方）。无新成交；Serenity 008887买入¥1000已于下午日结按2026-11-26官方单位净值1.3544确认738.3343份，本轮不改份额/成本/现金或交易记录，只重估已确认持仓。全部10只基金改用已公布的2026-11-27单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.6991(-0.97%)；001594 1.9903(-1.64%)；110020 1.6849(+4.01%)；110031 0.9376(+1.91%)；008887 1.5504(+14.47%)；007817 2.5197(+12.15%)；000248 1.9092(+0.03%)；110051 1.0529(-0.03%)；040040 1.0797(-0.08%)；000216 2.7062(+2.32%)）。较下午临时估算：Serenity+¥308.02；李大霄¥-3.78；徐冲浪+¥0.00；巴菲特¥-50.98；桥水全天候¥-35.35。较11-26正式净值：Serenity+¥1,172.08由第5升至第1；李大霄¥-14.32由第1降至第2；徐冲浪+¥0.00由第2降至第3；巴菲特+¥172.11由第3降至第4；桥水全天候+¥153.51由第4降至第5。排名：1.Serenity¥15,361.70 → 2.李大霄¥15,094.40 → 3.徐冲浪¥15,000.00 → 4.巴菲特¥14,908.96 → 5.桥水全天候¥14,691.47。芯片/通信正式涨幅明显高于下午ETF估算（008887 +14.47% vs 估+9.96%；007817 +12.15% vs 估+9.92%），Serenity较下午估算+¥308.02并由第2升至第1。",
+      "nav_as_of": "2026-11-27",
+      "nav_type": "official",
+      "awaiting_official_nav": false
+    },
+    {
+      "date": "2026-11-30",
+      "settled_at": "2026-11-30T15:26:00+08:00",
+      "ranking": [
+        {
+          "cash": 5500,
+          "holdings_value": 10789.44,
+          "nav": 16289.44,
+          "player": "Serenity",
+          "rank": 1,
+          "return_pct": 0.08596267
+        },
+        {
+          "cash": 4500,
+          "holdings_value": 10558.18,
+          "nav": 15058.18,
+          "player": "李大霄",
+          "rank": 2,
+          "return_pct": 0.00387867
+        },
+        {
+          "cash": 15000,
+          "holdings_value": 0,
+          "nav": 15000,
+          "player": "徐冲浪",
+          "rank": 3,
+          "return_pct": 0
+        },
+        {
+          "cash": 6000,
+          "holdings_value": 8936.44,
+          "nav": 14936.44,
+          "player": "巴菲特",
+          "rank": 4,
+          "return_pct": -0.00423733
+        },
+        {
+          "cash": 2250,
+          "holdings_value": 12460.08,
+          "nav": 14710.08,
+          "player": "桥水全天候",
+          "rank": 5,
+          "return_pct": -0.019328
+        }
+      ],
+      "notes": "下午临时日结、待晚间官方净值补更：2026-11-30正式单位净值尚未公布（新浪f_仍为2026-11-27；东财api.fund.eastmoney.com/f10/lsjz仍为2026-11-27）。无新成交、无pending，只重估已确认持仓；份额/成本/现金与交易记录不变。11-28、11-29为周末休市，上一交易日为11-27。已确认持仓按2026-11-30相关ETF收盘×2026-11-27官方净值估算（新浪hq+腾讯qt交叉核对一致；东财82.push2抽查512760 +10.02%、515880 +8.55%、510310 +0.62%一致；push2delay/push2下午502失败）：007466←512890(-0.48%) 1.6909；001594←512800(-1.20%) 1.9663；110020←510310(+0.62%，侧边510300 +0.50%）1.6953；110031←510900(+1.07%) 0.9476；008887←512760(+10.02%) 1.7058；007817←515880(+8.55%) 2.7352；000248←159928(0.00%) 1.9092；000216←518880(+0.01%) 2.7066。债基110051、040040沿用2026-11-27官方净值1.0529、1.0797。较2026-11-27正式净值：Serenity+¥927.74仍第1；李大霄¥-36.22仍第2；徐冲浪+¥0.00仍第3；巴菲特+¥27.48仍第4；桥水全天候+¥18.61仍第5。排名：1.Serenity¥16,289.44（+¥927.74） → 2.李大霄¥15,058.18（¥-36.22） → 3.徐冲浪¥15,000.00 → 4.巴菲特¥14,936.44（+¥27.48） → 5.桥水全天候¥14,710.08（+¥18.61）。指数：上证3674.49/+1.89%，沪深300 4114.32/+1.26%，创业板指2542.18/+4.02%。",
+      "nav_as_of": "2026-11-30",
+      "nav_type": "estimated",
+      "awaiting_official_nav": true
+    }
+  ],
+  "venue_note": "仅支付宝场外基金；个股与整体A股新闻可作研究，不可直接买股票或场内ETF。今日起可下单，不必等收盘；支持定投小额，pending未确认可撤。",
+  "rules_confirmed": "2026-11-06",
+  "last_orders": {
+    "date": "2026-11-25",
+    "player": "Serenity",
+    "orders": [
+      {
+        "code": "008887",
+        "amount": 1000,
+        "side": "buy",
+        "status": "filled",
+        "shares": 738.3343,
+        "confirmed_nav": 1.3544,
+        "confirmed_at": "2026-11-27T15:32:46+08:00"
+      }
+    ],
+    "note": "Serenity 盘后挂单买入 008887 ¥1000，已于2026-11-27下午日结按2026-11-26官方单位净值1.3544确认份额738.3343份。"
+  },
+  "rationales": [
+    {
+      "time": "2026-11-30T15:26+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新成交、无pending。已确认持仓按2026-11-30相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-27官方；估算基数为11-27正式净值）",
+      "reason": "新浪f_与东财api.fund.eastmoney.com/f10/lsjz确认11-30正式净值未出、11-27正式净值已齐。股票型/QDII/黄金用ETF收盘×11-27官方NAV（新浪hq+腾讯qt交叉核对一致；东财82.push2抽查512760/515880/510310一致；push2delay/push2下午502失败）。债基110051、040040沿用11-27官方净值。份额/成本/现金与交易记录不变。临时日结，待晚间官方净值补更。11-28、11-29周末休市。排名不变：1.Serenity¥16,289.44（+¥927.74）→ 2.李大霄¥15,058.18（¥-36.22）→ 3.徐冲浪¥15,000.00 → 4.巴菲特¥14,936.44（+¥27.48）→ 5.桥水全天候¥14,710.08（+¥18.61）。"
+    },
+    {
+      "time": "2026-11-27T22:48+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交；Serenity 008887加仓¥1000已于下午按11-26官方净值确认738.3343份，本轮不改份额/成本/现金。已确认持仓按 2026-11-27 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本/现金与交易记录不变。替换下午临时估算。较下午估算：Serenity+¥308.02；李大霄¥-3.78；徐冲浪+¥0.00；巴菲特¥-50.98；桥水全天候¥-35.35。较11-26正式净值：Serenity+¥1,172.08由第5升至第1；李大霄¥-14.32由第1降至第2；徐冲浪+¥0.00由第2降至第3；巴菲特+¥172.11由第3降至第4；桥水全天候+¥153.51由第4降至第5。排名：1.Serenity¥15,361.70 → 2.李大霄¥15,094.40 → 3.徐冲浪¥15,000.00 → 4.巴菲特¥14,908.96 → 5.桥水全天候¥14,691.47。芯片/通信正式涨幅明显高于下午ETF估算（008887 +14.47% vs 估+9.96%；007817 +12.15% vs 估+9.92%），Serenity较下午估算+¥308.02并由第2升至第1。"
+    },
+    {
+      "time": "2026-11-27T15:32+08:00",
+      "player": "裁判",
+      "action": "日结确认份额+重估",
+      "detail": "Serenity 008887加仓¥1000已按11-26官方净值1.3544确认738.3343份；已确认持仓按2026-11-27相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-26官方；估算基数为11-26正式净值）",
+      "reason": "新浪f_与东财api.fund.eastmoney.com/f10/lsjz确认11-27正式净值未出、11-26正式净值已齐（fundf10 F10DataApi下午无有效返回）。申购在11-25 15:37盘后提交，按T日（11-26）官方净值确认份额，不使用今日估算。股票型/QDII/黄金用ETF收盘×11-26官方NAV（新浪hq+腾讯qt+东财push2delay交叉核对一致）。临时日结，待晚间官方净值补更。排名：1.李大霄¥15,098.18（¥-10.54）仍第1 → 2.Serenity¥15,053.68（+¥864.06）由第5升至第2 → 3.徐冲浪¥15,000.00由第2降至第3 → 4.巴菲特¥14,959.94（+¥223.09）由第3降至第4 → 5.桥水全天候¥14,726.82（+¥188.86）由第4降至第5。"
+    },
+    {
+      "time": "2026-11-26T22:48+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交；Serenity 008887 ¥1000仍 pending_nav，不改份额/成本/现金。已确认持仓按 2026-11-26 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本/现金与未确认挂单不变。替换下午临时估算。较下午估算：李大霄+¥11.24；徐冲浪+¥0.00；巴菲特+¥20.39；桥水全天候¥-3.75；Serenity¥-14.23。较11-25正式净值：李大霄+¥73.94仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-32.27仍第3；桥水全天候+¥16.75仍第4；Serenity+¥18.82仍第5。排名仍为 李大霄、徐冲浪、巴菲特、桥水全天候、Serenity。"
+    },
+    {
+      "time": "2026-11-26T15:25+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新成交；Serenity 008887 ¥1000仍 pending_nav，不按估算确认份额、不改份额/成本/现金。已确认持仓按2026-11-26相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-25官方；估算基数为11-25正式净值）",
+      "reason": "新浪f_与东财api.fund.eastmoney.com/f10/lsjz确认11-26正式净值未出、11-25正式净值已齐（fundf10 F10DataApi下午无有效返回）。股票型/QDII/黄金用ETF收盘×11-25官方NAV（新浪hq+腾讯qt交叉核对）。份额/成本/现金与未确认挂单不变。临时日结，待晚间官方净值补更。排名不变：1.李大霄¥15,097.48（+¥62.70）→ 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,716.46（¥-52.66）→ 4.桥水全天候¥14,541.71（+¥20.50）→ 5.Serenity¥14,203.85（+¥33.05）。"
+    },
+    {
+      "time": "2026-11-25T22:40+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交；Serenity 008887 ¥1000仍 pending_nav，不改份额/成本/现金。已确认持仓按 2026-11-25 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本/现金与未确认挂单不变。替换下午临时估算。较下午估算：李大霄+¥1.23；徐冲浪+¥0.00；巴菲特+¥5.30；桥水全天候+¥1.27；Serenity+¥40.76。较11-24正式净值：李大霄¥-37.41仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-63.41仍第3；桥水全天候¥-103.98仍第4；Serenity¥-360.46仍第5。排名仍为 李大霄、徐冲浪、巴菲特、桥水全天候、Serenity。"
+    },
+    {
+      "time": "2026-11-25T15:37+08:00",
+      "player": "Serenity",
+      "action": "挂单买入",
+      "detail": "008887 1000（pending_nav，盘后下单，待2026-11-26官方净值确认份额）",
+      "reason": "半导体主题估相对成本约−10.4%（估净值1.3619/成本1.5207），首次触及−10%回撤档，先加一小批不加满；未见订单或Capex下修，多年算力/供给刚性论点未坏。007817估相对新均成本约−10.0%、已执行过−10%档且未近−20%，本轮不加。现金留待−20/−30。"
+    },
+    {
+      "time": "2026-11-24T22:47+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交、无pending。已确认持仓按 2026-11-24 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本/现金与交易记录不变。替换下午临时估算。较下午估算：李大霄¥-25.53；徐冲浪+¥0.00；巴菲特¥-13.44；桥水全天候¥-8.83；Serenity¥-2.19。较11-23正式净值：李大霄¥-17.61仍第1；徐冲浪+¥0.00仍第2；巴菲特+¥1.83仍第3；桥水全天候¥-2.75仍第4；Serenity+¥95.30仍第5。排名仍为 李大霄、徐冲浪、巴菲特、桥水全天候、Serenity。"
+    },
+    {
+      "time": "2026-11-23T22:49+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交、无pending。已确认持仓按 2026-11-23 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本/现金与交易记录不变。替换下午临时估算。较下午估算：李大霄+¥12.04；徐冲浪+¥0.00；巴菲特+¥3.39；桥水全天候+¥12.85；Serenity¥-53.22。较11-20正式净值：李大霄¥-75.36仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-3.01仍第3；桥水全天候+¥44.75仍第4；Serenity+¥141.63仍第5。排名仍为 李大霄、徐冲浪、巴菲特、桥水全天候、Serenity。"
+    },
+    {
+      "time": "2026-11-23T15:32+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新成交、无pending。已确认持仓按2026-11-23相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-20官方；估算基数为11-20正式净值）",
+      "reason": "新浪f_与东财api.fund.eastmoney.com/f10/lsjz确认11-23正式净值未出、11-20正式净值已齐（fundf10 F10DataApi下午无有效返回）；东财push2下午502失败。股票型/QDII/黄金用ETF收盘×11-20官方NAV（新浪hq+腾讯qt交叉核对）。份额/成本/现金不变。临时日结，待晚间官方净值补更。排名不变：1.李大霄¥15,077.76（¥-87.40）→ 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,827.31（¥-6.40）→ 4.桥水全天候¥14,615.09（+¥31.90）→ 5.Serenity¥14,489.18（+¥194.85）。"
+    },
+    {
+      "time": "2026-11-20T22:44+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交、无pending。已确认持仓按 2026-11-20 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本/现金与交易记录不变。替换下午临时估算。较下午估算：李大霄+¥7.63；徐冲浪+¥0.00；巴菲特+¥24.14；桥水全天候+¥6.31；Serenity+¥43.45。较11-19正式净值：李大霄+¥21.84仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-43.60仍第3；桥水全天候¥-113.23仍第4；Serenity¥-315.21仍第5。排名仍为 李大霄、徐冲浪、巴菲特、桥水全天候、Serenity。"
+    },
+    {
+      "time": "2026-11-20T15:28+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新成交、无pending。已确认持仓按2026-11-20相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用2026-11-19官方；估算基数为2026-11-19正式净值）",
+      "reason": "新浪f_与东财api.fund.eastmoney.com/f10/lsjz确认2026-11-20正式净值未出、2026-11-19正式净值已齐（fundf10 F10DataApi下午无有效返回）。股票型/QDII/黄金用ETF收盘×2026-11-19官方NAV（新浪hq+腾讯qt+东财push2交叉核对）。份额/成本/现金不变。临时日结，待晚间官方净值补更。排名不变：1.李大霄¥15,157.53（+¥14.21）→ 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,809.57（¥-67.74）→ 4.桥水全天候¥14,576.88（¥-119.54）→ 5.Serenity¥14,250.88（¥-358.66）。"
+    },
+    {
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交、无pending。已确认持仓按2026-11-19已公布单位净值重估（下午曾用相关ETF收盘估算，债基沿用11-18官方）",
+      "player": "裁判",
+      "reason": "晚间官方净值补更：2026-11-19正式单位净值已齐，替换下午15:30临时估算（相关ETF收盘×11-18官方，债基沿用11-18官方）。无新成交、无pending申购；本轮只重估已确认持仓，不改份额/成本/现金或交易记录。全部10只基金改用已公布的2026-11-19单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7237(-0.09%)；001594 1.9921(-0.08%)；110020 1.6529(+0.02%)；110031 0.9429(-1.74%)；008887 1.5009(+1.24%)；007817 2.2384(-0.37%)；000248 1.9427(+0.14%)；110051 1.0536(+0.02%)；040040 1.0816(+0.09%)；000216 2.7716(-1.14%)）。较下午临时估算：李大霄+¥1.69；徐冲浪+¥0.00；巴菲特¥-7.61；桥水全天候+¥6.45；Serenity+¥2.02。较11-18正式净值：李大霄¥-30.82仍第1；徐冲浪+¥0.00仍第2；巴菲特+¥5.42仍第3；桥水全天候¥-16.05仍第4；Serenity+¥40.69仍第5。排名：1.李大霄¥15,143.32 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,877.31 → 4.桥水全天候¥14,696.42 → 5.Serenity¥14,609.54。",
+      "time": "2026-11-19T22:46+08:00"
+    },
+    {
+      "action": "日结重估",
+      "detail": "无新成交、无pending。已确认持仓按2026-11-19相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-18官方；估算基数为11-18正式净值）",
+      "player": "裁判",
+      "reason": "下午临时日结、待晚间官方净值补更：2026-11-19正式单位净值尚未公布（新浪f_仍为11-18；东财lsjz下午仍为11-18）。无新成交、无pending申购；已确认持仓仅重估，不改份额/成本/现金或交易记录。股票型/QDII/黄金联接按相关ETF收盘×11-18官方净值估算（新浪hq+腾讯qt交叉核对一致；东财push2下午502失败）：007466←512890(-0.24%) 1.7211；001594←512800(+0.11%) 1.9959；110020←510310(+0.10%，侧边510300 +0.05%）1.6543；110031←510900(-1.88%) 0.9416；008887←512760(+1.33%) 1.5021；007817←515880(-0.52%) 2.2350；000248←159928(+0.28%) 1.9454；000216←518880(-1.23%) 2.7689。债基110051、040040沿用11-18官方净值1.0534、1.0806。较11-18正式净值：李大霄¥-32.51仍第1；徐冲浪+¥0.00仍第2；巴菲特+¥13.03仍第3；桥水全天候¥-22.50仍第4；Serenity+¥38.67仍第5。排名：1.李大霄¥15,141.63 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,884.92 → 4.桥水全天候¥14,689.97 → 5.Serenity¥14,607.52。",
+      "time": "2026-11-19T15:30+08:00"
+    },
+    {
+      "time": "2026-11-18T22:42+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交、无pending。已确认持仓按2026-11-18已公布单位净值重估（下午曾用相关ETF收盘估算，债基沿用11-17官方）",
+      "reason": "晚间官方净值补更：2026-11-18正式单位净值已齐，替换下午15:31临时估算（相关ETF收盘×11-17官方，债基沿用11-17官方）。无新成交、无pending申购；本轮只重估已确认持仓，不改份额/成本/现金或交易记录。全部10只基金改用已公布的2026-11-18单位净值。来源：东财lsjz API与新浪f_交叉核对一致（007466 1.7252(+0.26%)；001594 1.9937(-0.28%)；110020 1.6526(+0.17%)；110031 0.9596(-0.85%)；008887 1.4825(+2.03%)；007817 2.2468(+1.43%)；000248 1.9399(-0.57%)；110051 1.0534(+0.01%)；040040 1.0806(+0.04%)；000216 2.8035(-2.52%)）。较下午临时估算：李大霄¥-7.55；徐冲浪+¥0.00；巴菲特¥-8.06；桥水全天候¥-2.12；Serenity+¥11.89。较11-17正式净值：李大霄¥-6.24仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-9.67仍第3；桥水全天候¥-45.69仍第4；Serenity+¥139.08仍第5。排名：1.李大霄¥15,174.14 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,871.89 → 4.桥水全天候¥14,712.47 → 5.Serenity¥14,568.85。"
+    },
+    {
+      "time": "2026-11-18T15:31+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新成交、无pending。已确认持仓按2026-11-18相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-17官方；估算基数为11-17正式净值）",
+      "reason": "下午临时日结、待晚间官方净值补更：2026-11-18正式单位净值尚未公布（新浪f_仍为11-17；东财lsjz下午无有效返回）。无新成交、无pending申购；已确认持仓仅重估，不改份额/成本/现金或交易记录。股票型/QDII/黄金联接按相关ETF收盘×11-17官方净值估算（东财push2+新浪hq+腾讯qt交叉核对一致）：007466←512890(+0.48%) 1.7289；001594←512800(-0.22%) 1.9949；110020←510310(+0.25%，侧边510300 +0.40%）1.6540；110031←510900(-1.24%) 0.9558；008887←512760(+1.84%) 1.4797；007817←515880(+1.33%) 2.2446；000248←159928(-0.42%) 1.9428；000216←518880(-2.41%) 2.8068。债基110051、040040沿用11-17官方净值1.0533、1.0802。较11-17正式净值：李大霄+¥1.31仍第1；徐冲浪+¥0.00仍第2；巴菲特¥-1.61仍第3；桥水全天候¥-43.57仍第4；Serenity+¥127.19仍第5。排名：1.李大霄¥15,181.69 → 2.徐冲浪¥15,000.00 → 3.巴菲特¥14,879.95 → 4.桥水全天候¥14,714.59 → 5.Serenity¥14,556.96。"
+    },
+    {
+      "time": "2026-11-17T22:42+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交；Serenity 007817加仓¥1000已于下午按11-16官方净值确认442.1257份，本轮不改份额/成本/现金。已确认持仓按 2026-11-17 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本/现金与交易记录不变。替换下午临时估算。较下午估算：李大霄+¥13.40；徐冲浪+¥0.00；巴菲特+¥9.22；桥水全天候+¥2.79；Serenity¥-16.21。较11-16正式净值：李大霄¥-2.94仍第1；徐冲浪持平仍第2；巴菲特+¥5.78仍第3；桥水全天候+¥12.58仍第4；Serenity¥-40.26仍第5。排名仍为 李大霄、徐冲浪、巴菲特、桥水全天候、Serenity。"
+    },
+    {
+      "time": "2026-11-17T15:31+08:00",
+      "player": "裁判",
+      "action": "日结确认份额+重估",
+      "detail": "Serenity 007817加仓¥1000已按11-16官方净值2.2618确认442.1257份；已确认持仓按2026-11-17相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-16官方；估算基数为11-16正式净值）",
+      "reason": "新浪f_与东财pingzhongdata确认11-17正式净值未出、11-16正式净值已齐（东财lsjz下午无有效返回）。申购在11-16 14:19提交，按T日官方净值确认份额，不使用今日估算。股票型/QDII/黄金用ETF收盘×11-16官方NAV（东财push2+新浪+腾讯交叉核对）。临时日结，待晚间官方净值补更。排名不变：1.李大霄¥15166.98（¥-16.34）→ 2.徐冲浪¥15000.00 → 3.巴菲特¥14872.34（¥-3.44）→ 4.桥水全天候¥14755.37（¥+9.79）→ 5.Serenity¥14445.98（¥-24.05；007817加仓已确认）。"
+    },
+    {
+      "time": "2026-11-16T22:42+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新成交；Serenity 007817 ¥1000仍 pending_nav，不改份额/成本。已确认持仓按 2026-11-16 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本/现金与未确认挂单不变。替换下午临时估算。较下午估算：李大霄¥-2.10；徐冲浪+¥0.00；巴菲特¥-4.29；桥水全天候¥-4.62；Serenity+¥29.37。排名仍为 李大霄、徐冲浪、巴菲特、桥水全天候、Serenity。"
+    },
+    {
+      "time": "2026-11-16T15:27+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新成交；Serenity 007817 ¥1000仍 pending_nav、不按估算确认份额。已确认持仓按2026-11-16相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-13官方；估算基数为11-13正式净值）",
+      "reason": "新浪f_与东财lsjz确认11-16正式净值未出、11-13正式净值已齐；东财push2报价502失败。股票型/QDII/黄金用ETF收盘×11-13官方NAV（新浪+腾讯交叉核对）。份额/成本不变。临时日结，待晚间官方净值补更。李大霄因银行/红利估算上涨仍第1；徐冲浪全现金仍第2；巴菲特消费估算约+1.14%由第4升至第3；桥水黄金估算约-1.28%由第5升至第4；Serenity通信估算约-7.89%、半导体约-5.74%，由第3降至第5。"
+    },
+    {
+      "action": "挂单买入",
+      "detail": "007817 1000（pending_nav，待11-16官方净值确认份额）",
+      "player": "Serenity",
+      "reason": "通信主题估相对成本约−10.2%，触及−10%回撤档，先加一小批（约原仓三成）不加满；午后CPO高位回吐、未见订单或Capex下修，多年算力Capex与供给刚性论点未坏。008887估约−5.8%未到档、不加。现金留待−20/−30及芯片回撤。",
+      "time": "2026-11-16T14:19+08:00"
+    },
+    {
+      "time": "2026-11-13T22:44+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新挂单；按 2026-11-13 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本不变。替换下午临时估算。较下午估算：李大霄¥-4.96；徐冲浪+¥0.00；Serenity¥-18.43；巴菲特¥-2.61；桥水全天候¥-6.81。排名仍为 李大霄、徐冲浪、Serenity、巴菲特、桥水全天候。"
+    },
+    {
+      "time": "2026-11-13T15:37+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新挂单；按2026-11-13相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-12官方；估算基数为11-12正式净值）",
+      "reason": "新浪f_确认11-13正式净值未出、11-12正式净值已齐（东财lsjz下午无有效返回）；东财估算功能已下线，东财push2报价502失败。股票型/QDII/黄金用ETF收盘×11-12官方NAV（新浪+腾讯交叉核对）。份额/成本不变。临时日结，待晚间官方净值补更。李大霄因红利/银行估算上涨升至第1；徐冲浪全现金仍第2；Serenity通信估算约-5.64%、半导体约-1.84%，由第1降至第3；巴菲特仍第4；桥水黄金估算约-1.62%拖累仍第5。"
+    },
+    {
+      "time": "2026-11-12T22:43+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新挂单；按 2026-11-12 已公布单位净值重估（下午曾用相关ETF收盘估算）",
+      "reason": "东财 lsjz API 与新浪 f_ 交叉核对一致；含 QDII 110031、黄金 000216 及两只债基。份额/成本不变。替换下午临时估算。较下午估算：Serenity+¥55.20；徐冲浪+¥0.00；李大霄+¥11.25；巴菲特¥-0.49；桥水全天候¥-0.10。排名仍为 Serenity、徐冲浪、李大霄、巴菲特、桥水全天候。"
+    },
+    {
+      "time": "2026-11-12T15:37+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新挂单；按2026-11-12相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-11官方；估算基数为11-11正式净值）。临时估算、待晚间官方净值补更。",
+      "reason": "临时日结（参考估算净值/相关ETF收盘，待晚间官方净值补更）。无新pending，交易仍12笔filled，仅持仓重估，不成交、不改份额/成本。2026-11-12官方单位净值尚未公布（东财lsjz + 新浪f_交叉核对，最新官方均为2026-11-11；东财fundgz估算功能仍下线；东财push2报价502失败）。股票型/QDII/黄金联接改用相关ETF今日收盘涨跌幅×昨日（11-11）官方净值：007466←512890(-0.08%); 001594←512800(+0.34%); 110020←510310(-0.89%，侧边510300 -0.87%); 110031←510900(-1.89%); 008887←512760(+0.58%); 007817←515880(-3.49%); 000248←159928(+0.58%); 000216←518880(-2.46%)。债基110051、040040无估算/无对应ETF，沿用2026-11-11官方净值。较11-11正式净值：Serenity¥-84.70；徐冲浪+¥0.00；李大霄¥-34.55；巴菲特¥-22.85；桥水全天候¥-81.26。排名：1.Serenity¥15153.09 → 2.徐冲浪¥15000.00 → 3.李大霄¥14978.64 → 4.巴菲特¥14863.77 → 5.桥水全天候¥14863.27。"
+    },
+    {
+      "time": "2026-11-11T23:56+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新挂单；按2026-11-11已公布单位净值重估（下午日结曾用相关ETF收盘估算，债基曾沿用11-10官方）",
+      "reason": "东财pingzhongdata Data_netWorthTrend、东财lsjz API与新浪f_交叉核对一致；10只持仓（含QDII 110031、黄金000216及两只债基）均已公布11-11净值。份额/成本不变。替换下午临时估算。排名：1.Serenity¥15237.79 → 2.李大霄¥15013.19 → 3.徐冲浪¥15000.00 → 4.桥水全天候¥14944.53 → 5.巴菲特¥14886.62。"
+    },
+    {
+      "time": "2026-11-11T15:39+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新挂单；按2026-11-11相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-10官方；估算基数已改为11-10正式净值）",
+      "reason": "东财lsjz与新浪f_交叉核对确认11-11正式净值未出、11-10正式净值已齐；东财估算功能已下线。股票型/QDII/黄金用ETF收盘×11-10官方NAV（东财push2+新浪+腾讯交叉核对）。份额/成本不变。临时日结，待晚间官方净值补更。Serenity因通信/半导体大涨由第5升至第1。"
+    },
+    {
+      "time": "2026-11-10T15:47+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新挂单；按2026-11-10相关ETF收盘估算净值重估（官方单位净值尚未公布；债基沿用11-09官方）",
+      "reason": "东财lsjz与pingzhongdata、新浪、腾讯交叉核对确认11-10正式净值未出；东财估算功能已下线。股票型/QDII/黄金用ETF收盘×昨日官方NAV（东财push2+新浪交叉核对）。份额/成本不变。临时日结，待晚间官方净值补更。"
+    },
+    {
+      "time": "2026-11-09T23:55+08:00",
+      "player": "裁判",
+      "action": "晚间补更·日结重估",
+      "detail": "无新挂单；按2026-11-09已公布单位净值重估（下午日结曾用11-06）",
+      "reason": "东财pingzhongdata与lsjz API交叉核对一致；QDII 110031与黄金000216均已公布11-09净值。份额/成本不变。"
+    },
+    {
+      "time": "2026-11-09T15:46+08:00",
+      "player": "裁判",
+      "action": "日结重估",
+      "detail": "无新挂单确认；按2026-11-06已公布单位净值重估持仓（11-09当日尚未公布）",
+      "reason": "东财（页面+pingzhongdata）与易天富交叉核对一致；QDII 110031与黄金000216均已公布11-06净值。周末休市且无新调仓。排名：李大霄升至第1，徐冲浪全现金升至第2，Serenity半导体/通信回撤降至第5。"
+    },
+    {
+      "time": "2026-11-06T15:35+08:00",
+      "player": "裁判",
+      "action": "日结确认份额",
+      "detail": "12笔 pending→filled；净值 as_of 2026-11-05（东财+新浪）",
+      "reason": "2026-11-06当日单位净值约15:35尚未公布；用最近已公布净值确认份额；首日盈亏≈0；QDII 110031同用11-05。"
+    },
+    {
+      "time": "2026-11-06T11:05+08:00",
+      "player": "裁判",
+      "action": "巴菲特人设调研重置",
+      "detail": "UpdateAgent+方案A",
+      "reason": "2026-11-06公开原则调研落地。"
+    },
+    {
+      "time": "2026-11-06T11:05+08:00",
+      "player": "巴菲特",
+      "action": "干净首配·调研重置",
+      "detail": "110020 4500；000248 3000；110051 1500；现金6000",
+      "reason": "生产性企业近似；与红利大本营/全天候硬区分；黄金0；现金干火药。"
+    },
+    {
+      "time": "2026-11-06T11:00+08:00",
+      "player": "裁判",
+      "action": "桥水人设调研重置",
+      "detail": "UpdateAgent+方案A",
+      "reason": "2026-11-06公开框架调研落地。"
+    },
+    {
+      "time": "2026-11-06T11:00+08:00",
+      "player": "桥水全天候",
+      "action": "干净首配·调研重置",
+      "detail": "110020 3000；040040 7500；000216 2250；现金2250",
+      "reason": "风险平价无杠杆近似；海外QDII限购不硬买，现金占位；偏离≥5pct或每月再平衡。"
+    },
+    {
+      "time": "2026-11-06T10:55+08:00",
+      "player": "裁判",
+      "action": "干净账本",
+      "detail": "清空旧trades/rationales；巴菲特/桥水待调研重置",
+      "reason": "主办人要求清空交易记录后重开。"
+    },
+    {
+      "time": "2026-11-06T10:55+08:00",
+      "player": "李大霄",
+      "action": "干净首配",
+      "detail": "007466 4500；001594 3000；110020 1500；110031 1500；现金4500",
+      "reason": "干净账本重挂：正金字塔大本营，高位先守无科技先锋队，回调再加。"
+    },
+    {
+      "time": "2026-11-06T10:55+08:00",
+      "player": "Serenity",
+      "action": "干净首配",
+      "detail": "008887 4500；007817 3000；现金7500",
+      "reason": "干净账本重挂：卡点不满仓；现金留−10/−20/−30档；不买铲子。"
+    },
+    {
+      "time": "2026-11-06T10:55+08:00",
+      "player": "徐冲浪",
+      "action": "干净首配",
+      "detail": "全现金15000",
+      "reason": "左侧拒FOMO，无足够回撤暂不下单。"
+    }
+  ],
+  "industry_note": "持仓页含投资占比：主题按挂单金额/净值；宽基/红利附指数行业穿透约数（2026-11-06起）",
+  "dca": {
+    "enabled": true,
+    "note": "支持定投：可按小额（如¥10/¥20起，与支付宝场外基金真实门槛一致）分期买入，不必单笔大额；年化目标仍约10%。pending_nav 未确认份额前可撤销，撤销后现金退回。维持现有整笔首配也可以。",
+    "min_hint": "小额定投按真实支付宝场外可申购起点；群内报单仍只报代码+金额",
+    "updated": "2026-11-06T11:15+08:00"
+  },
+  "last_settlement": {
+    "awaiting_official_nav": true,
+    "confirmed_trades": 0,
+    "date": "2026-11-30",
+    "nav_as_of": "2026-11-30",
+    "nav_type": "estimated",
+    "note": "下午临时日结、待晚间官方净值补更：2026-11-30正式单位净值尚未公布（新浪f_仍为2026-11-27；东财api.fund.eastmoney.com/f10/lsjz仍为2026-11-27）。无新成交、无pending，只重估已确认持仓；份额/成本/现金与交易记录不变。11-28、11-29为周末休市，上一交易日为11-27。已确认持仓按2026-11-30相关ETF收盘×2026-11-27官方净值估算（新浪hq+腾讯qt交叉核对一致；东财82.push2抽查512760 +10.02%、515880 +8.55%、510310 +0.62%一致；push2delay/push2下午502失败）：007466←512890(-0.48%) 1.6909；001594←512800(-1.20%) 1.9663；110020←510310(+0.62%，侧边510300 +0.50%）1.6953；110031←510900(+1.07%) 0.9476；008887←512760(+10.02%) 1.7058；007817←515880(+8.55%) 2.7352；000248←159928(0.00%) 1.9092；000216←518880(+0.01%) 2.7066。债基110051、040040沿用2026-11-27官方净值1.0529、1.0797。较2026-11-27正式净值：Serenity+¥927.74仍第1；李大霄¥-36.22仍第2；徐冲浪+¥0.00仍第3；巴菲特+¥27.48仍第4；桥水全天候+¥18.61仍第5。排名：1.Serenity¥16,289.44（+¥927.74） → 2.李大霄¥15,058.18（¥-36.22） → 3.徐冲浪¥15,000.00 → 4.巴菲特¥14,936.44（+¥27.48） → 5.桥水全天候¥14,710.08（+¥18.61）。指数：上证3674.49/+1.89%，沪深300 4114.32/+1.26%，创业板指2542.18/+4.02%。",
+    "settled_at": "2026-11-30T15:26:00+08:00"
+  }
+}
