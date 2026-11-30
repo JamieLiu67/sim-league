@@ -24,8 +24,8 @@ export function buildNavChart(
   for (let value = yMin; value <= yMax + 0.001; value += step) {
     const y = yAt(value);
     grid.push(
-      svg("line", { x1: pad.l, x2: width - pad.r, y1: y, y2: y, stroke: "#f3d0e0", "stroke-width": 1 }),
-      svg("text", { x: pad.l - 8, y: y + 4, "text-anchor": "end", fill: "#5c3a48", "font-size": 11 },
+      svg("line", { x1: pad.l, x2: width - pad.r, y1: y, y2: y, stroke: "#e8e0e3", "stroke-width": 1 }),
+      svg("text", { x: pad.l - 8, y: y + 4, "text-anchor": "end", fill: "#6a5961", "font-size": 11 },
         textNode(`¥${Math.round(value).toLocaleString("zh-CN")}`),
       ),
     );
@@ -37,7 +37,7 @@ export function buildNavChart(
     x2: width - pad.r,
     y1: baseY,
     y2: baseY,
-    stroke: "#1a1216",
+    stroke: "#1c1418",
     "stroke-width": 1,
     "stroke-dasharray": "4 4",
   });
@@ -80,7 +80,7 @@ export function buildNavChart(
     xLabels.push(
       svg(
         "text",
-        { x: xAt(index), y: height - 8, "text-anchor": "middle", fill: "#5c3a48", "font-size": 11 },
+        { x: xAt(index), y: height - 8, "text-anchor": "middle", fill: "#6a5961", "font-size": 11 },
         textNode(`${Number(month)}/${Number(day)}`),
       ),
     );
