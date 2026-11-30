@@ -1,0 +1,20 @@
+{
+  "name": "sim-league",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "check": "node scripts/check-ledger.mjs && node --experimental-strip-types scripts/check-view.ts",
+    "build": "npm run check && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "sanitize": "node scripts/sanitize-ledger.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}
