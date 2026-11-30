@@ -206,7 +206,7 @@ function view(vm: ViewModel, route: Route): HTMLElement {
 }
 
 function standings(vm: ViewModel): HTMLElement {
-  const section = el("section", {});
+  const section = el("section", { class: "board" });
   section.append(
     el("div", { class: "section-head" },
       el("h2", { text: "净值排行" }),
@@ -380,7 +380,7 @@ function playersView(vm: ViewModel, focus: string | null): HTMLElement {
       }),
     );
   }
-  const section = el("section", {},
+  const section = el("section", { class: "players-page" },
     el("div", { class: "section-head" },
       el("h2", { text: "持仓" }),
       el("p", { text: "代码、份额、投入成本、市值和盈亏都来自当前账本。单位净值旁边会写明是临时估算、官方净值，还是沿用上一笔官方净值。" }),
@@ -499,7 +499,7 @@ function holdingNavLabel(holding: HoldingView): string {
 
 function pnlView(vm: ViewModel): HTMLElement {
   const maxAbs = Math.max(...vm.players.map((player) => Math.abs(player.pnl)), 1);
-  const section = el("section", {},
+  const section = el("section", { class: "pnl-page" },
     el("div", { class: "section-head" },
       el("h2", { text: "盈亏贡献" }),
       el("p", { text: "盈亏 = 市值 − 投入成本。现金的盈亏是 0。某一笔占本人总盈亏的比例，在总盈亏很小的时候会超过 100%，那不是这只基金自己的收益率。" }),
@@ -528,7 +528,7 @@ function pnlView(vm: ViewModel): HTMLElement {
   for (const item of vm.themePnl) {
     themeRows.append(pnlLine(item.theme, item.pnl, item.pnl / (vm.leaguePnl || 1), vm.leaguePnl !== 0, maxTheme, item.cost > 0 ? pct((item.value - item.cost) / item.cost) : "", "占五人总盈亏"));
   }
-  section.append(el("article", { class: "panel" }, el("h3", { text: "按主题看五人合计" }), themeRows));
+  section.append(el("article", { class: "panel span-all" }, el("h3", { text: "按主题看五人合计" }), themeRows));
   return section;
 }
 
@@ -553,12 +553,12 @@ function pnlLine(
 }
 
 function themesView(vm: ViewModel): HTMLElement {
-  const section = el("section", {},
+  const section = el("section", { class: "themes-page" },
     el("div", { class: "section-head" },
       el("h2", { text: "行业和主题" }),
       el("p", { text: "占比 = 市值或现金 ÷ 这位选手当前净值，现金也算在里面。五人合计按每个人的净值加总。" }),
     ),
-    el("article", { class: "panel" },
+    el("article", { class: "panel span-all" },
       el("h3", { text: "五人合计" }),
       stackBar(vm.themeBook, vm.leagueNav),
     ),
@@ -572,7 +572,7 @@ function themesView(vm: ViewModel): HTMLElement {
     const list = el("ul", { class: "notes" });
     for (const item of notes) list.append(el("li", {}, el("strong", { text: item.code }), el("span", { text: item.text })));
     section.append(
-      el("article", { class: "panel" },
+      el("article", { class: "panel span-all" },
         el("h3", { text: "基金里大概是什么" }),
         el("p", { class: "caption", text: "下面是指数的大致结构，方便看行业方向，不是基金当天的持仓清单。" }),
         list,
@@ -603,7 +603,7 @@ function stackBar(slices: Slice[], total: number): HTMLElement {
 function ideasView(vm: ViewModel, who: string | null): HTMLElement {
   const selected = who ?? "players";
   const ideas = filterIdeas(vm.ideas, selected);
-  const section = el("section", {},
+  const section = el("section", { class: "ideas-page" },
     el("div", { class: "section-head" },
       el("h2", { text: "操作思路" }),
       el("p", { text: "默认先看选手自己的买卖和持有理由。裁判写下的日结说明在「日结」里。时间都是北京时间。" }),
@@ -657,7 +657,7 @@ function tradesView(vm: ViewModel, who: string | null): HTMLElement {
   }
   const trades = who ? vm.trades.filter((trade) => trade.player === who) : vm.trades;
   const quiet = vm.players.filter((player) => !vm.trades.some((trade) => trade.player === player.name)).map((player) => player.name);
-  const section = el("section", {},
+  const section = el("section", { class: "trades-page" },
     el("div", { class: "section-head" },
       el("h2", { text: "成交记录" }),
       el("p", { text: "已确认的申购。份额按确认净值计算。时间都是北京时间。" }),
